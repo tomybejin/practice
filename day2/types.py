@@ -1,0 +1,5 @@
+print(type("Montreal"))
+print(type(4))
+print(type(4.5))
+print(type(True))
+print(type("4"))

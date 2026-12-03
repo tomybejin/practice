@@ -1,0 +1,6 @@
+print("Tomy")
+print("Montreal")
+print("My goal by the end of January is to be comfortable with Linux, Python, and Microsft Azure")
+print()
+print("5+3")
+print(5+3)
