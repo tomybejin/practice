@@ -1,0 +1,5 @@
+# Secret keys: never commit
+*.env
+
+# Python's automatic cache 
+_pychache_/
