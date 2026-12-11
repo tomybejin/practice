@@ -2,4 +2,4 @@
 *.env
 
 # Python's automatic cache 
-_pychache_/
+__pycache__/
