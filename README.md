@@ -6,11 +6,11 @@ Daily practice in Python, Linux and Git on the path to AI agent development and 
 
 # What's inside
 
-- `day 2` to `day11`: one folder per study day
-- `day11/todo.py`: a to-do list that runs in the teminal
+- `day2` to `day11`: one folder per study day
+- `day11/todo.py`: a to-do list that runs in the terminal
 
 
-#Skills so far
+## Skills so far
 
 
 - **Python:** variables, input, if/elif/else, loops, lists, dictionaries, functions
